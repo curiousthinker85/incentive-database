@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IncentivePro
 
 Employee Incentive Management Dashboard - A comprehensive solution for managing sales incentives, approvals, and performance tracking.
@@ -54,3 +55,6 @@ The system supports multiple user roles:
 ## License
 
 MIT
+=======
+# IncentivePro
+>>>>>>> 3a7272963bfd97f529c7c5f2f19c14e74a07070b
