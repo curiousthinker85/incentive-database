@@ -26,3 +26,8 @@ dist-ssr
 # Environment / secrets — never commit these
 backend/.env
 .env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
